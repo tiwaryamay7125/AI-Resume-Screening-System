@@ -14,7 +14,9 @@ Screen multiple resumes against a job description in seconds. Get ranked candida
 
 
 ### Deployed on Vercel
-Live link `https://ai-resume-screening-system-one.vercel.app/`
+# RecruitLens — AI Resume Screener
+
+🔗 **Live Demo: [https://ai-resume-screening-system-one.vercel.app](https://ai-resume-screening-system-one.vercel.app)**
 
 ---
 
