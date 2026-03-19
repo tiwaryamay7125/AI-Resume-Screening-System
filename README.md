@@ -11,30 +11,10 @@ Screen multiple resumes against a job description in seconds. Get ranked candida
 
 **Stack**: Next.js 14 · TypeScript · Tailwind CSS · GPT-4o-mini · unpdf · mammoth · Vercel
 
----
 
-## 🚀 Deploy to Vercel (3 steps)
 
-### 1. Push to GitHub
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-gh repo create resume-screener --public --push
-# Or: git remote add origin https://github.com/YOUR_USER/resume-screener.git && git push -u origin main
-```
-
-### 2. Import to Vercel
-1. Go to [vercel.com/new](https://vercel.com/new)
-2. Import your GitHub repo
-3. Framework preset: **Next.js** (auto-detected)
-4. Add environment variable:
-   - **Key**: `OPENAI_API_KEY`
-   - **Value**: `sk-...your-key...`
-5. Click **Deploy**
-
-### 3. Done ✅
-Your app is live at `https://resume-screener-xxx.vercel.app`
+### Deployed on Vercel
+Live link `https://ai-resume-screening-system-one.vercel.app/`
 
 ---
 
