@@ -95,7 +95,7 @@ recommendation must be exactly one of: "Strong Fit" | "Moderate Fit" | "Not Fit"
 
     // Step 4: Call Groq
     const completion = await groq.chat.completions.create({
-      model: 'llama-3.3-70b-versatile',
+      model: 'openai/gpt-oss-20b',
       messages: [
         { role: 'system', content: systemPrompt },
         { role: 'user', content: userPrompt },
